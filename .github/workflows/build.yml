@@ -18,6 +18,9 @@ jobs:
       - name: Unpack project
         run: unzip -o UltraPOS-native.zip
 
+      - name: Apply patch
+        run: unzip -o patch2.zip
+
       - name: Setup JDK 17
         uses: actions/setup-java@v4
         with:
